@@ -1,0 +1,56 @@
+# =========================
+# Node.js E-commerce Backend
+# =========================
+
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build / dist outputs
+dist/
+build/
+
+# Cache & temp files
+.cache/
+tmp/
+temp/
+
+# OS-specific files
+.DS_Store       # macOS
+Thumbs.db       # Windows
+
+# IDE/editor configs
+.vscode/
+.idea/
+
+# PM2 & process manager files
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Database files & dumps
+*.sql
+*.sqlite
+*.db
+
+# Uploaded files (local storage)
+uploads/
+public/uploads/
+
+# Test coverage reports
+coverage/
+
+# Miscellaneous archives
+*.tgz
